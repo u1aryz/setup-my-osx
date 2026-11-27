@@ -34,3 +34,5 @@ skills_packages:
     skill: domain-modeling
   - repo: https://github.com/mattpocock/skills
     skill: grilling
+  - repo: https://github.com/wshobson/agents
+    skill: mobile-android-design
