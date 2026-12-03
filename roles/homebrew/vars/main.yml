@@ -66,6 +66,7 @@ homebrew_packages:
   - { name: rsync }
 homebrew_cask_packages:
   - { name: 1password }
+  - { name: 1password-cli }
   - { name: raycast }
   - { name: google-chrome }
   - { name: gcloud-cli }
