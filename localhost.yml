@@ -23,3 +23,18 @@
     - { role: mise, tags: mise }
     - { role: herdr, tags: herdr }
     - { role: skills, tags: skills }
+
+  post_tasks:
+    # HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK により、依存先だけ更新されて
+    # 依存元（例: libgit2）が古いまま取り残されるため、最後にまとめて更新する。
+    # 実行中のAnsible自体が入れ替わる可能性があるため、必ず最後に実行する。
+    # 自動cleanupで旧バージョンのAnsibleが削除されると、実行中のAnsibleが
+    # 結果のデシリアライズ時に module_legacy_m2c を読み込めず失敗するため、無効化する。
+    - name: 古くなったformulaを更新
+      ansible.builtin.command:
+        cmd: brew upgrade --formula
+      environment:
+        HOMEBREW_NO_INSTALL_CLEANUP: "1"
+      register: homebrew_upgrade_result
+      changed_when: homebrew_upgrade_result.stdout | length > 0
+      tags: homebrew
