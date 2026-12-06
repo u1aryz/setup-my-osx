@@ -102,3 +102,4 @@ homebrew_cask_packages:
   - { name: ghostty }
   - { name: codex }
   - { name: penso/tap/herdr-gpui }
+  - { name: rex-app }
