@@ -94,7 +94,6 @@ homebrew_cask_packages:
   - { name: claude-code }
   - { name: firefox }
   - { name: losslesscut }
-  - { name: opencode-desktop }
   - { name: codex-app }
   - { name: android-commandlinetools }
   - { name: android-platform-tools }
