@@ -19,4 +19,4 @@ deploy-select:
 	if [ -n "$$tags" ]; then $(MAKE) deploy TAGS=$$tags; fi
 
 format:
-	ansible-lint --fix
+	ANSIBLE_DEPRECATION_WARNINGS=False ansible-lint --fix
