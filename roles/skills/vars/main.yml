@@ -36,3 +36,5 @@ skills_packages:
     skill: grilling
   - repo: https://github.com/wshobson/agents
     skill: mobile-android-design
+  - repo: https://github.com/kaankiziltug/logo-design-skill
+    skill: logo-design
