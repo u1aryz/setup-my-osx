@@ -14,8 +14,6 @@ skills_packages:
     skill: workers-best-practices
   - repo: https://github.com/cloudflare/security-audit-skill
     skill: security-audit
-  - repo: https://github.com/brianlovin/claude-config
-    skill: simplify
   - repo: https://github.com/pproenca/dot-skills
     skill: wxt-browser-extensions
   - repo: https://github.com/tanstack-skills/tanstack-skills
