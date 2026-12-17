@@ -64,6 +64,7 @@ homebrew_packages:
   - { name: git-delta }
   - { name: act }
   - { name: rsync }
+  - { name: uv }
 homebrew_cask_packages:
   - { name: 1password }
   - { name: 1password-cli }
