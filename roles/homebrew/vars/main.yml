@@ -96,6 +96,7 @@ homebrew_cask_packages:
   - { name: firefox }
   - { name: losslesscut }
   - { name: codex-app }
+  - { name: antigravity-cli }
   - { name: android-commandlinetools }
   - { name: android-platform-tools }
   - { name: orbstack }
