@@ -16,7 +16,6 @@
 
   roles:
     - { role: fish, tags: fish }
-    - { role: vscode, tags: vscode }
     - { role: dotfiles, tags: dotfiles }
     - { role: osx_defaults, tags: osx_defaults }
     - { role: homebrew, tags: homebrew }

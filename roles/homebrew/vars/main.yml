@@ -78,7 +78,6 @@ homebrew_cask_packages:
   - { name: google-drive }
   - { name: flux-app }
   - { name: slack }
-  - { name: visual-studio-code }
   - { name: vlc }
   - { name: charles }
   - { name: aerial }

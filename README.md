@@ -7,7 +7,6 @@
 このツールは以下のコンポーネントの設定を自動化します：
 
 - Fish Shell
-- Visual Studio Code
 - dotfiles
 - macOSシステム設定
 - Homebrew
